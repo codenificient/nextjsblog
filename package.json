@@ -19,6 +19,6 @@
     "remark": "^13.0.0",
     "remark-html": "^13.0.2",
     "sass": "^1.41.1",
-    "tailwindcss": "^2.2.15"
+    "tailwindcss": "^4.0.0"
   }
 }
